@@ -1,53 +1,39 @@
-<h1 align="center">Hi 👋, I'm Abanob Sadek</h1>
-<h3 align="center">💻 Software Developer</h3>
+# Abanob Sadek
 
-<h2 align="left">Hi, I'm Abanob! 👋 A Software Developer passionate about building innovative and scalable solutions.</h2>
+**Computer Science graduate · Software & AI Engineering · New York City**
 
-- 🔗 Connect with me on [LinkedIn](https://www.linkedin.com/in/abanob-sadek-909640235/)  
-- 📫 How to reach me abanobsadek2@gmail.com 
-- 📄 Check out my resume: [My Resume](https://orange-ansley-4.tiiny.site)  
+Interested in high-performance C++ systems, Python backends, applied AI, information retrieval, and developer tools. Open to early-career software and AI engineering opportunities.
 
-###
+[LinkedIn](https://www.linkedin.com/in/abanob-sadek-909640235/) · [Email](mailto:abanobsadek2@gmail.com) · [All repositories](https://github.com/abanob219?tab=repositories)
 
-<h3 align="left">Languages and Tools:</h3>
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-</div>
+## Selected projects
 
-###
+[![SchemaHarbor — model-driven data platform](https://raw.githubusercontent.com/abanob219/SchemaHarbor/main/docs/images/cover.svg)](https://github.com/abanob219/SchemaHarbor)
 
-<h3 align="left">Connect with me:</h3>
-<div align="left">
-  <a href="https://www.linkedin.com/in/abanob-sadek-909640235/" target="blank">
-    <img align="center" src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
-  </a>
-  <a href="mailto:abanobsadek2@gmail.com">
-    <img align="center" src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo" />
-  </a>
-</div>
+| Project | What to explore |
+| --- | --- |
+| [**SchemaHarbor**](https://github.com/abanob219/SchemaHarbor) | Typed Python documents, SQLite, FastAPI, read-only MCP and C++20 retrieval. [v0.1.0 preview and demo video](https://github.com/abanob219/SchemaHarbor/releases/tag/v0.1.0). |
+| [**ApexGridAI**](https://github.com/abanob219/ApexGridAI) | C++20 energy forecasting, diagnostics and constrained optimization; includes historical and synthetic evaluations. |
+| [**CiteWise**](https://github.com/abanob219/CiteWise) | Document retrieval and citation validation with unsupported-query rejection. |
+| [**VectorForge**](https://github.com/abanob219/VectorForge) | C++20 exact and approximate vector search; recall/latency benchmarks and metadata filtering. |
+| [**TensorForge**](https://github.com/abanob219/TensorForge) | Educational C++ transformer with manual backpropagation, gradient checks and a constrained sequence-recall experiment. |
+| [**PLAN-IT**](https://github.com/abanob219/PLAN-IT) | Collaborative academic project-management application using React, Firebase and Vite. Team project. |
 
-###
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abanob219&langs_count=6&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
-</p>
+## More experiments
 
+- [AgentLab](https://github.com/abanob219/AgentLab): controlled agent evaluation and trace replay.
+- [StreamForge](https://github.com/abanob219/StreamForge): probabilistic sketches and streaming anomaly detection.
+- [SupplyFlow](https://github.com/abanob219/SupplyFlow): C++ min-cost network flow and allocation scenarios.
+- [ContextVault](https://github.com/abanob219/ContextVault): scoped memory retrieval and context-budget compilation.
 
-<br clear="both">
+## Technical interests
 
-![Snake animation](https://github.com/abanob219/abanob219/blob/main/dist/github-contribution-grid-snake.svg)
+**Languages:** C++, Python, JavaScript / TypeScript  
+**Frameworks & tools:** React, FastAPI, SQLite, Firebase, Git, CMake / Make  
+**Topics:** algorithms, data structures, model evaluation, testing, retrieval, API design
 
+Several repositories are AI-assisted educational portfolio projects. Their READMEs document reproducible results and limitations, rather than claims of production deployment or independent commercial experience. Feedback, issues and carefully reviewed contributions are welcome.
 
+## Activity
 
-
+![Contribution animation](https://github.com/abanob219/abanob219/blob/main/dist/github-contribution-grid-snake.svg)
