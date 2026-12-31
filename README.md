@@ -6,13 +6,23 @@ Interested in high-performance C++ systems, Python backends, applied AI, informa
 
 [LinkedIn](https://www.linkedin.com/in/abanob-sadek-909640235/) · [Email](mailto:abanobsadek2@gmail.com) · [All repositories](https://github.com/abanob219?tab=repositories)
 
+## Try the live demos
+
+| Demo | Explore |
+| --- | --- |
+| [**SchemaHarbor** ↗](https://abanob219.github.io/SchemaHarbor/) | Typed synthetic records, search, CRUD and analytics in a browser-only playground. |
+| [**ApexGridAI** ↗](https://abanob219.github.io/ApexGridAI/) | Compute a 24-hour battery optimizer solution under new constraints. |
+| [**TensorForge** ↗](https://abanob219.github.io/TensorForge/) | Run exported trained weights, inspect attention heads and next-token probabilities. |
+
+No login, installation or API key is needed for the demos. Each explains how its browser implementation relates to the native project.
+
 ## Selected projects
 
 [![SchemaHarbor — model-driven data platform](https://raw.githubusercontent.com/abanob219/SchemaHarbor/main/docs/images/cover.svg)](https://github.com/abanob219/SchemaHarbor)
 
 | Project | What to explore |
 | --- | --- |
-| [**SchemaHarbor**](https://github.com/abanob219/SchemaHarbor) | Typed Python documents, SQLite, FastAPI, read-only MCP and C++20 retrieval. [v0.1.0 preview and demo video](https://github.com/abanob219/SchemaHarbor/releases/tag/v0.1.0). |
+| [**SchemaHarbor**](https://github.com/abanob219/SchemaHarbor) | Typed Python documents, SQLite, FastAPI, read-only MCP and C++20 retrieval. [v0.1.1 installer and source](https://github.com/abanob219/SchemaHarbor/releases/tag/v0.1.1) · [walkthrough video](https://github.com/abanob219/SchemaHarbor/releases/tag/v0.1.0). |
 | [**ApexGridAI**](https://github.com/abanob219/ApexGridAI) | C++20 energy forecasting, diagnostics and constrained optimization; includes historical and synthetic evaluations. |
 | [**CiteWise**](https://github.com/abanob219/CiteWise) | Document retrieval and citation validation with unsupported-query rejection. |
 | [**VectorForge**](https://github.com/abanob219/VectorForge) | C++20 exact and approximate vector search; recall/latency benchmarks and metadata filtering. |
@@ -37,3 +47,4 @@ Several repositories are AI-assisted educational portfolio projects. Their READM
 ## Activity
 
 ![Contribution animation](https://github.com/abanob219/abanob219/blob/main/dist/github-contribution-grid-snake.svg)
+
