@@ -4,7 +4,7 @@
 
 Interested in high-performance C++ systems, Python backends, applied AI, information retrieval, and developer tools. Open to early-career software and AI engineering opportunities.
 
-[LinkedIn](https://www.linkedin.com/in/abanob-sadek-909640235/) · [Email](mailto:abanobsadek2@gmail.com) · [All repositories](https://github.com/abanob219?tab=repositories)
+[Portfolio & résumé](https://abanob-sadek-engineering.dreamygrove4096.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/abanob-sadek-909640235/) · [Email](mailto:abanobsadek2@gmail.com) · [All repositories](https://github.com/abanob219?tab=repositories)
 
 ## Try the live demos
 
