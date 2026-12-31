@@ -1,6 +1,8 @@
 # Abanob Sadek
 
-**Computer Science graduate · Software & AI Engineering · New York City**
+**B.S. Computer Science · CUNY College of Staten Island · Software & AI Engineering**
+
+New York City · Open to full-time roles, including remote opportunities
 
 Interested in high-performance C++ systems, Python backends, applied AI, information retrieval, and developer tools. Open to early-career software and AI engineering opportunities.
 
@@ -35,6 +37,13 @@ No login, installation or API key is needed for the demos. Each explains how its
 - [StreamForge](https://github.com/abanob219/StreamForge): probabilistic sketches and streaming anomaly detection.
 - [SupplyFlow](https://github.com/abanob219/SupplyFlow): C++ min-cost network flow and allocation scenarios.
 - [ContextVault](https://github.com/abanob219/ContextVault): scoped memory retrieval and context-budget compilation.
+
+## Open-source contributions
+
+Recent AI-assisted contributions submitted for upstream review (not yet merged):
+
+- [CLI11 #1549](https://github.com/CLIUtils/CLI11/pull/1549) — C++ documentation and regression tests for literal bracket arguments.
+- [span #59](https://github.com/tcbrindle/span/pull/59) — test-suite compatibility with a custom namespace configuration.
 
 ## Technical interests
 
